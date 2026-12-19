@@ -1,0 +1,30 @@
+{
+  "name": "apify-sitelens-quickstart",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Working Python and Node.js examples for 4 Apify actors (Instagram Reels, Google Ads Transparency, Audio/Video transcript, Threads) + the SiteLens URL metadata API on RapidAPI.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "quickstart": "node node/quickstart.mjs",
+    "sitelens": "node node/sitelens.mjs",
+    "reels": "node node/instagram-reels.mjs",
+    "google-ads": "node node/google-ads.mjs",
+    "transcript": "node node/audio-video-transcript.mjs",
+    "threads": "node node/threads-scraper.mjs"
+  },
+  "keywords": [
+    "apify",
+    "rapidapi",
+    "sitelens",
+    "scraper",
+    "seo",
+    "transcript",
+    "threads",
+    "instagram-reels",
+    "google-ads-transparency"
+  ],
+  "license": "MIT"
+}
