@@ -1,6 +1,6 @@
 # apify-sitelens-quickstart
 
-> ⏳ **EDGE30 · D-1 — 30% off ends Dec 22, 2026 15:45 KST** on SebitLab's Gumroad tools: AI Context Bundler Pro $9 → **$6.30** · All-in-One Bundle $19 → **$13.30** · 30-day money-back guarantee.
+**SebitLab's Gumroad tools: AI Context Bundler Pro $9 one-time · All-in-One Bundle $19 · 30-day money-back guarantee.**
 > **→ Direct checkout: https://lovelife465.gumroad.com/l/ai-context-bundler-pro?wanted=true · https://lovelife465.gumroad.com/l/ai-dev-bundle?wanted=true**
 
 **Working Python & Node.js examples for 4 Apify actors + the SiteLens URL metadata API (RapidAPI).**
