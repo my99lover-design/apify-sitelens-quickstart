@@ -254,3 +254,20 @@ so a run stops before it can exceed the cap.
 ## License
 
 MIT © 2026 SebitLab
+
+---
+
+## More SebitLab tools (Korean, 2026-12)
+
+Independent, browser-first tools for Korean practitioners — no login, files stay in the browser:
+
+| Tool | What it does | Link |
+|---|---|---|
+| **SellerCheck** | Coupang Wing / Naver Smart Store order vs settlement CSV·XLSX reconciliation (free sample, Pro $19) | https://sellercheck-kr.my99lover.workers.dev |
+| **BidX-Ray** | Korean public procurement RFP (HWPX·PDF) toxic-clause scanner (Pro $29) | https://bidx-ray-kr.my99lover.workers.dev |
+| **CarbonSnap** | SME Scope 1·2 and EU CBAM one-page report generator (Pro $39) | https://carbonsnap-kr.my99lover.workers.dev |
+| **ChemGuard KR** | GHS secondary-container label 6-item check & MSDS submission-number checklist (Pro $29) | https://chemguard-kr.my99lover.workers.dev |
+| **AIAct Ready** | EU AI Act Article 50 disclosure kit (Pro $39) | https://aiact-ready.my99lover.workers.dev |
+| **DisputePack** | Chargeback evidence packet PDF generator (Pro $29) | https://disputepack.my99lover.workers.dev |
+
+Each tool is independent and not affiliated with the marketplaces, agencies or platforms it references.
